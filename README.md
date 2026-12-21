@@ -169,7 +169,7 @@ git push
 
 ### Before
 
-> AI Computer Vision 개발자
+> AI Computer Vision 개발자 교육을 잘 마치기 
 
 ### During
 
