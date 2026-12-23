@@ -1,4 +1,4 @@
-# Python Day 1 · Python과 첫 만남 (요약)
+# Python Day 1 · Python과 첫 만남
 
 ## 핵심 정리
 
